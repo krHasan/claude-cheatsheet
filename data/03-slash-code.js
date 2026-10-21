@@ -42,7 +42,7 @@ CHEATSHEET.add({
         {
           key: "/doctor",
           type: "slash",
-          desc: "Setup checkup that diagnoses and can fix issues — install, bloated CLAUDE.md, unused skills, slow hooks. Alias `/checkup`",
+          desc: "Setup checkup that diagnoses and can fix issues — install, bloated CLAUDE.md, unused skills, slow hooks. `/doctor prompt-audit` audits instruction files instead. Alias `/checkup`",
         },
         {
           key: "/insights",
@@ -57,12 +57,17 @@ CHEATSHEET.add({
         {
           key: "/loop",
           type: "slash",
-          desc: "Re-run a prompt on an interval; omit it and Claude self-paces. `/loop 5m /code-review`",
+          desc: "Re-run a prompt on an interval; omit it and Claude self-paces. `/loop 5m /code-review`. Alias `/proactive`",
         },
         {
           key: "/security-review",
           type: "slash",
           desc: "Scan the current branch's diff against origin's default branch for vulnerabilities",
+        },
+        {
+          key: "/cd",
+          type: "slash",
+          desc: "Move this session to a new working directory, keeping the conversation. `/cd ../api`",
         },
         {
           key: "/hooks",

@@ -40,6 +40,11 @@ CHEATSHEET.add({
           desc: "Start in an isolated git worktree (`--tmux` for panes)",
         },
         {
+          key: "--desktop",
+          type: "code",
+          desc: "Open the Claude Desktop app here instead of the terminal. Add `-c` or `--resume <id>` to carry a session over",
+        },
+        {
           key: "--safe-mode",
           type: "code",
           desc: "Disable all customizations to debug a broken config",

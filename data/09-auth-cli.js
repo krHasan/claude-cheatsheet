@@ -65,12 +65,12 @@ CHEATSHEET.add({
           desc: "Agent view — monitor & dispatch background sessions. `--json` to script it",
         },
         {
-          key: "claude attach <id>",
+          key: "claude attach <id|name>",
           type: "code",
-          desc: "Open a background session in this terminal",
+          desc: "Open a background session in this terminal. Part of its name works in place of the id",
         },
         {
-          key: "claude logs <id>",
+          key: "claude logs <id|name>",
           type: "code",
           desc: "Print a background session's recent output",
         },

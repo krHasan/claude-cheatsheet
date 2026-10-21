@@ -17,7 +17,7 @@ CHEATSHEET.add({
         {
           key: "/effort",
           type: "slash",
-          desc: "Effort: `low`…`xhigh`, `max`, `ultracode`, `auto`; `status` prints it",
+          desc: "Effort: `low`…`xhigh`, `max`, `auto`; `status` prints it. `ultracode on` / `off` toggles ultracode at the current level",
         },
         {
           key: "/advisor",
@@ -74,6 +74,6 @@ CHEATSHEET.add({
   ],
   tip: {
     label: "Models available",
-    text: "Opus 5.5 (default) · Fable 5.1 · Sonnet 5 · Haiku 4.5",
+    text: "Opus 5.5 (default) · Fable 5.1 · Sonnet 5.5 · Haiku 5.5",
   },
 });

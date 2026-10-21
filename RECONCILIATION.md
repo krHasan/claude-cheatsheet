@@ -6,6 +6,45 @@ Claude Code build the page was verified against; it should match `version` in
 
 ---
 
+## 2.1.306 — 2026-10-21
+
+Full pass, 2.1.281 → 2.1.306. Verified against the local `2.1.306` binary, `claude --help` and
+subcommand helps, and `/docs/en/{commands,interactive-mode,cli-reference,sessions,skills,remote-control,model-config,settings-reference}`.
+No 2.1.281 binary remained on disk, so new-in-window items were dated from the docs' version notes.
+
+**Fixed (was wrong)**
+
+- `claude project purge` → `claude purge` — the old form now only prints the rename notice.
+- Card 11 `--sandbox` / `--no-sandbox` — removed in v2.1.300 (server exits with an error). Row replaced by
+  `--chrome` / `--no-chrome`; sandboxing now comes from settings. Closes last pass's open question.
+- Models: `sonnet` → Sonnet 5.5 (v2.1.284), `haiku` → Haiku 5.5 (v2.1.293). `00-meta.js`, card 4 tip, and the
+  `Alt+T` row (no effect on any 5.5 model or Fable).
+
+**Changed**
+
+- Aliases recorded: `/resume` (`/continue`), `/rename` (`/name`, binary only), `/loop` (`/proactive`).
+- `/effort ultracode on|off` (v2.1.284), `/doctor prompt-audit` (v2.1.283), `claude attach|logs <id|name>` (v2.1.290),
+  `claude purge --dry-run` / `--all`, remote-control `-d` / `--debug=<filter>` (v2.1.282).
+- `Ctrl+C` — `Up` brings a cleared draft back (v2.1.288 / v2.1.292).
+- Session picker: `k` / `j` navigation and `1`–`9` to resume by position.
+
+**Added**
+
+- Card 2: `/subtask <task>`, and a row for resuming a still-running background session (attaches, v2.1.285).
+- Card 3: `/cd <path>`. Card 8: `--desktop` (v2.1.285).
+
+**Left alone**
+
+- Binary-only or gated commands not added: `/focus`, `/recap` (already on card 11), `/version`, `/loops`, `/alias`,
+  `/workflows`, `/artifacts`, `/list-agents`, `/desktop`, `/ultraplan`, `/pause-memory`, `/wellbeing`.
+- New CLI flags not added (niche, no version note in window): `--restricted`, `--ax-screen-reader`, `--permission-prompts`.
+
+**Open questions for the next pass**
+
+- `Ctrl+L`: still `chat:clearInput` in the binary's Chat map, still "Redraw the screen" in the docs. Card follows the docs.
+
+---
+
 ## 2.1.281 — 2026-09-24
 
 Full pass, 2.1.251 → 2.1.281. Verified against the local `2.1.281` binary, `claude --help` and

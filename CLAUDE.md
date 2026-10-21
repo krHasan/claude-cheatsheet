@@ -91,7 +91,7 @@ Version and model facts live in `data/00-meta.js` only — `version`, `defaultMo
 `updated`, `platforms`. They render into both the meta strip and the footer, so there is one
 place to update them.
 
-The command tables were last reconciled against Claude Code 2.1.281 (September 2026).
+The command tables were last reconciled against Claude Code 2.1.306 (October 2026).
 
 Run `/update-commands` to redo that reconciliation against whatever build is installed now.
 The skill carries the full procedure — how to read the command and keybinding tables straight

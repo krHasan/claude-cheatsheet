@@ -12,7 +12,7 @@ CHEATSHEET.add({
         {
           key: "Ctrl+C",
           type: "kbd",
-          desc: "Interrupt running op. First press clears input, second exits",
+          desc: "Interrupt running op. First press clears input, second exits. [[Up]] brings a cleared draft back",
         },
         {
           key: "Esc",
@@ -97,7 +97,7 @@ CHEATSHEET.add({
         {
           key: "Alt+T",
           type: "kbd",
-          desc: "Toggle extended thinking (no effect on Opus 5.5 or Fable — always on)",
+          desc: "Toggle extended thinking (no effect on the 5.5 models or Fable — always on)",
         },
         {
           key: "Alt+O",

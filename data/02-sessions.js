@@ -42,7 +42,12 @@ CHEATSHEET.add({
         {
           key: "/resume",
           type: "slash",
-          desc: "Switch conversation from inside a session. `/resume <name>` needs an exact match",
+          desc: "Switch conversation from inside a session. `/resume <name>` needs an exact match. Alias `/continue`",
+        },
+        {
+          key: "Still running in bg",
+          type: "text",
+          desc: "Resuming a live background session attaches to it; a prompt on the command line becomes its next turn",
         },
         {
           key: "Restored",
@@ -62,7 +67,12 @@ CHEATSHEET.add({
         {
           key: "↑ / ↓",
           type: "kbd",
-          desc: "Move between sessions; [[Enter]] resumes the highlighted one",
+          desc: "Move between sessions (or [[k]] / [[j]]); [[Enter]] resumes the highlighted one",
+        },
+        {
+          key: "1–9",
+          type: "kbd",
+          desc: "Resume the session at that position in the list",
         },
         {
           key: "→ / ←",
@@ -117,7 +127,7 @@ CHEATSHEET.add({
         {
           key: "/rename auth-refactor",
           type: "slash",
-          desc: "Name it mid-session. The name also shows on the prompt bar",
+          desc: "Name it mid-session. The name also shows on the prompt bar. Alias `/name`",
         },
         {
           key: "Generated title",
@@ -148,6 +158,11 @@ CHEATSHEET.add({
           key: "/fork [prompt]",
           type: "slash",
           desc: "Copy the conversation into a new background session and keep working here",
+        },
+        {
+          key: "/subtask <task>",
+          type: "slash",
+          desc: "Hand a side task to a subagent that inherits the conversation; its result comes back here",
         },
         {
           key: "/background [prompt]",
@@ -187,9 +202,9 @@ CHEATSHEET.add({
           desc: "Ask an existing session a question and get structured output back",
         },
         {
-          key: "claude project purge [path]",
+          key: "claude purge [path]",
           type: "code",
-          desc: "Delete a project's transcripts, tasks, file history & config entry now",
+          desc: "Delete a project's transcripts, tasks, file history & config entry now. `--dry-run`, `--all`",
         },
         {
           key: "cleanupPeriodDays",

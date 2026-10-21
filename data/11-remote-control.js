@@ -70,14 +70,14 @@ CHEATSHEET.add({
           desc: "Starting permission mode for the server's sessions, e.g. `acceptEdits`",
         },
         {
-          key: "--sandbox / --no-sandbox",
+          key: "--chrome / --no-chrome",
           type: "code",
-          desc: "Filesystem & network isolation for the sessions. Off by default",
+          desc: "Claude in Chrome for the server's sessions. Off by default. `--sandbox` was removed — sandbox via settings",
         },
         {
-          key: "--verbose · --debug-file <p>",
+          key: "--verbose · -d · --debug-file <p>",
           type: "code",
-          desc: "Detailed connection logs; write them to a file",
+          desc: "Detailed connection logs, debug logging (`--debug=api,hooks`), or write them to a file",
         },
         {
           key: "--remote-control-session-name-prefix",
