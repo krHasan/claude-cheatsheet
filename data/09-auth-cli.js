@@ -82,7 +82,7 @@ CHEATSHEET.add({
         {
           key: "claude rm <id>",
           type: "code",
-          desc: "Delete it, and its worktree when safe. Transcript stays resumable",
+          desc: "Remove it from the list, and its worktree when safe. Conversation stays resumable",
         },
         {
           key: "claude respawn [id]",

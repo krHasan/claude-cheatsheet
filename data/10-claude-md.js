@@ -15,6 +15,11 @@ CHEATSHEET.add({
           desc: "Project instructions at repo root (auto-loaded)",
         },
         {
+          key: "./AGENTS.md",
+          type: "code",
+          desc: "Read instead when no project CLAUDE.md exists here or above. Change it in `/config` → Project instructions",
+        },
+        {
           key: "~/.claude/CLAUDE.md",
           type: "code",
           desc: "Global user instructions applied to every session",

@@ -67,7 +67,7 @@ CHEATSHEET.add({
         {
           key: "Shift+Enter",
           type: "kbd",
-          desc: "New line in iTerm2, WezTerm, Ghostty, Kitty, Warp, Apple Terminal, Windows Terminal; `/terminal-setup` for others",
+          desc: "New line in iTerm2, WezTerm, Ghostty, Kitty, Warp, foot, Windows Terminal 1.25+; run `/terminal-setup` for VS Code, Cursor & Zed. Not in gnome-terminal or JetBrains",
         },
         {
           key: "Option+Enter",

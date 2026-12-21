@@ -22,7 +22,7 @@ CHEATSHEET.add({
         {
           key: "/advisor",
           type: "slash",
-          desc: "Let Claude consult a stronger model at key moments. `/advisor fable`, `off`",
+          desc: "Deprecated — turns off from January 5, 2027. Lets Claude consult a second model at key moments. `/advisor off`",
         },
         {
           key: "/fast",
@@ -37,7 +37,7 @@ CHEATSHEET.add({
         {
           key: "/config",
           type: "slash",
-          desc: "Open the full interactive settings interface",
+          desc: "Open the settings interface, or set one directly: `/config theme=dark`. Alias `/settings`",
         },
         {
           key: "/permissions",
@@ -47,7 +47,7 @@ CHEATSHEET.add({
         {
           key: "/mcp",
           type: "slash",
-          desc: "Manage MCP server connections. `/mcp enable` / `/mcp disable`",
+          desc: "Manage MCP servers & sign-in. `/mcp reconnect` / `enable` / `disable` take a server name or `all`",
         },
         {
           key: "/keybindings",
@@ -62,7 +62,7 @@ CHEATSHEET.add({
         {
           key: "/tui",
           type: "slash",
-          desc: "Switch renderer — `default` or `fullscreen` (flicker-free) — keeping the conversation",
+          desc: "Switch renderer — `classic` or `fullscreen` (flicker-free) — keeping the conversation",
         },
         {
           key: "/ide",
@@ -74,6 +74,6 @@ CHEATSHEET.add({
   ],
   tip: {
     label: "Models available",
-    text: "Opus 5.5 (default) · Fable 5.1 · Sonnet 5.5 · Haiku 5.5",
+    text: "Opus 5.5 (default) · Fable 5.2 · Sonnet 5.5 · Haiku 5.5",
   },
 });

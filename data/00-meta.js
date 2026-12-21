@@ -2,10 +2,10 @@
 CHEATSHEET.meta({
   brand: "Claude Code",
   tagline: "Developer Reference",
-  version: "2.1.306",
+  version: "2.1.353",
   defaultModel: "Opus 5.5",
-  models: ["Opus 5.5 (default)", "Fable 5.1", "Sonnet 5.5", "Haiku 5.5"],
-  updated: "October 2026",
+  models: ["Opus 5.5 (default)", "Fable 5.2", "Sonnet 5.5", "Haiku 5.5"],
+  updated: "December 2026",
   platforms:
     "macOS 13+ · Windows 10+ · Ubuntu 20.04+ · Debian 10+ · Alpine 3.19+",
   links: [

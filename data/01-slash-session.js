@@ -57,7 +57,7 @@ CHEATSHEET.add({
         {
           key: "/tasks",
           type: "slash",
-          desc: "View & manage background work — subagents (finished ones too) and shells. Alias `/bashes`",
+          desc: "View & manage background work — subagents (finished ones too), shells, scheduled tasks & `/loop` wakeups. Alias `/bashes`",
         },
       ],
     },

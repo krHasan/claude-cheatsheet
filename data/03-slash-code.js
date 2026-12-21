@@ -22,7 +22,7 @@ CHEATSHEET.add({
         {
           key: "/code-review",
           type: "slash",
-          desc: "Review diff, PR, branch or path for bugs. `low`…`max` effort, `--fix`, `--comment`; `ultra` = cloud multi-agent. Alias `/review`",
+          desc: "Review diff, PR, branch or path for bugs. `low`…`max` effort, `--fix`, `--comment`, `--include-nits`; `ultra` = cloud multi-agent. Alias `/review`",
         },
         {
           key: "/simplify",
@@ -37,7 +37,7 @@ CHEATSHEET.add({
         {
           key: "/plan",
           type: "slash",
-          desc: "Enter plan mode. `/plan fix the auth bug` starts on that task",
+          desc: "Have Claude write a plan before it works. `/plan fix the auth bug` starts on that task; `/plan open` opens the plan",
         },
         {
           key: "/doctor",
@@ -57,12 +57,22 @@ CHEATSHEET.add({
         {
           key: "/loop",
           type: "slash",
-          desc: "Re-run a prompt on an interval; omit it and Claude self-paces. `/loop 5m /code-review`. Alias `/proactive`",
+          desc: "Re-run a prompt on an interval; omit it and Claude self-paces. `/loop 5m /code-review`. Ends after 30 days. Alias `/proactive`",
         },
         {
           key: "/security-review",
           type: "slash",
           desc: "Scan the current branch's diff against origin's default branch for vulnerabilities",
+        },
+        {
+          key: "/ship",
+          type: "slash",
+          desc: "Commit, push & open a PR if there is none, review it, then watch it and push fixes. You do the merge. `/ship stop` ends the watch",
+        },
+        {
+          key: "/steward",
+          type: "slash",
+          desc: "Same watch on an already-open PR, without the review first. `/steward stop` ends it",
         },
         {
           key: "/cd",

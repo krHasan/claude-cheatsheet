@@ -12,7 +12,7 @@ CHEATSHEET.add({
         {
           key: "claude remote-control",
           type: "code",
-          desc: "Server mode — stays running and serves sessions to claude.ai/code & the Claude app. Space toggles a QR code, `w` toggles worktree spawning",
+          desc: "Server mode — stays running and serves sessions to claude.ai/code & the Claude app. Alias `claude rc`. Space toggles a QR code, `w` toggles worktree spawning",
         },
         {
           key: "claude --remote-control",
@@ -22,7 +22,7 @@ CHEATSHEET.add({
         {
           key: "/remote-control",
           type: "slash",
-          desc: "Hand the session you are already in to remote, carrying history. `/rc` is the alias; an argument sets the title",
+          desc: "Hand the session you are already in to remote, carrying history. `/rc` is the alias. Text after it is sent to Claude as a message — name the session with `/rename`. `/remote-control off` disconnects",
         },
         {
           key: "/mobile",
@@ -68,6 +68,11 @@ CHEATSHEET.add({
           key: "--permission-mode <mode>",
           type: "code",
           desc: "Starting permission mode for the server's sessions, e.g. `acceptEdits`",
+        },
+        {
+          key: "--settings <file>",
+          type: "code",
+          desc: "Settings file for every session it starts, read once at launch — restart the server after editing it",
         },
         {
           key: "--chrome / --no-chrome",
@@ -117,7 +122,7 @@ CHEATSHEET.add({
         {
           key: "/config",
           type: "slash",
-          desc: "`Enable Remote Control for all sessions` — auto-connect toggle: `true` / `false` / `default`",
+          desc: "`Enable Remote Control for all sessions` — auto-connect toggle: `on` / `off` / `default`",
         },
         {
           key: "remoteControlAtStartup",
@@ -162,7 +167,7 @@ CHEATSHEET.add({
         {
           key: "/rename · /color · /fast",
           type: "text",
-          desc: "Same argument-only rule. `/autocompact 500k` sets the window",
+          desc: "Same argument-only rule. Also `/autocompact 500k`, `/plan <task>`, `/subtask <task>`; `/focus` toggles",
         },
         {
           key: "/mcp reconnect",
@@ -184,6 +189,6 @@ CHEATSHEET.add({
   ],
   tip: {
     label: "Requirements",
-    text: "Needs a Pro, Max, Team, or Enterprise claude.ai login — API keys, Bedrock / Vertex / Foundry, a custom `ANTHROPIC_BASE_URL`, and `DISABLE_TELEMETRY`-style opt-outs all block it. Execution stays on your machine, so the local process must keep running — start it in `tmux` or `screen` over SSH.",
+    text: "Needs a Pro, Max, Ultra, Team, or Enterprise claude.ai login — API keys, Bedrock / Vertex / Foundry, a custom `ANTHROPIC_BASE_URL`, and `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC` or `CLAUDE_CODE_DISABLE_FEATURE_FLAGS` all block it. Execution stays on your machine, so the local process must keep running — start it in `tmux` or `screen` over SSH.",
   },
 });

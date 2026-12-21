@@ -12,7 +12,7 @@ CHEATSHEET.add({
         {
           key: "claude -c",
           type: "code",
-          desc: "`--continue` — most recent session in this directory. Skips `-p`, SDK, background & `/loop`-first sessions",
+          desc: "`--continue` — most recent session in this directory. Skips `-p`, SDK, `/loop`-first & still-running background sessions",
         },
         {
           key: "claude -r",
@@ -57,7 +57,7 @@ CHEATSHEET.add({
         {
           key: "Not restored",
           type: "text",
-          desc: "Pass `--mcp-config`, `--settings`, `--plugin-dir`, `--fallback-model` & `--add-dir` again",
+          desc: "Pass `--mcp-config`, `--settings`, `--plugin-dir`, `--fallback-model`, `--add-dir` & tool flags like `--allowedTools` again",
         },
       ],
     },
@@ -68,11 +68,6 @@ CHEATSHEET.add({
           key: "↑ / ↓",
           type: "kbd",
           desc: "Move between sessions (or [[k]] / [[j]]); [[Enter]] resumes the highlighted one",
-        },
-        {
-          key: "1–9",
-          type: "kbd",
-          desc: "Resume the session at that position in the list",
         },
         {
           key: "→ / ←",
@@ -92,7 +87,7 @@ CHEATSHEET.add({
         {
           key: "/",
           type: "kbd",
-          desc: "Search — or just start typing. Paste a GitHub / GitLab / Bitbucket PR or MR URL to find the session that made it",
+          desc: "Search — or just start typing (digits too). Paste a GitHub / GitLab / Bitbucket PR or MR URL to find the session that made it",
         },
         {
           key: "Ctrl+A",
@@ -137,7 +132,7 @@ CHEATSHEET.add({
         {
           key: "Display name",
           type: "text",
-          desc: "`my-app-3f` in agent view is not a resume handle. Accepting a plan sets a real title",
+          desc: "`my-app-3f` in session listings is not a resume handle; a name or generated title replaces it. Accepting a plan retitles from the plan",
         },
         {
           key: "Collision",
@@ -187,7 +182,7 @@ CHEATSHEET.add({
         {
           key: "/export",
           type: "slash",
-          desc: "Menu to copy or save the transcript as readable text. `/export notes.txt` skips the menu",
+          desc: "Menu to copy or save the transcript as readable text. `/export notes.txt` skips the menu, but won't overwrite an existing file",
         },
         {
           key: "~/.claude/projects/<project>/<session-id>.jsonl",
@@ -230,7 +225,7 @@ CHEATSHEET.add({
     },
   ],
   tip: {
-    label: "Resume from summary",
-    text: "On Pro or Max, resuming a session over 100k tokens that has been idle about an hour offers three ways in: run `/compact` first, load it as-is, or stop asking. The prompt cache has expired either way, so the next request reprocesses the history once.",
+    label: "Resuming a long session",
+    text: "On Pro, Max or Ultra, reopening a long conversation after a long break can show what share of your 5-hour limit it would use. Resume only if the next task needs the history; otherwise start a new conversation. If `Resume from summary` is offered, it uses less of your limit.",
   },
 });

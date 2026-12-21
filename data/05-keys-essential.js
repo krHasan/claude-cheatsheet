@@ -32,7 +32,7 @@ CHEATSHEET.add({
         {
           key: "Ctrl+L",
           type: "kbd",
-          desc: "Redraw screen (fix garbled display)",
+          desc: "Redraw screen (fix garbled display), keeping input & conversation",
         },
         {
           key: "Ctrl+R",
@@ -47,7 +47,7 @@ CHEATSHEET.add({
         {
           key: "Ctrl+Enter",
           type: "kbd",
-          desc: "Send queued messages now, interrupting the turn (also [[Ctrl+X Ctrl+S]])",
+          desc: "Send queued messages now — running commands & subagents move to the background, otherwise the turn is interrupted (also [[Ctrl+X Ctrl+S]])",
         },
         {
           key: "Ctrl+Z",
@@ -88,6 +88,11 @@ CHEATSHEET.add({
           key: "Shift+Tab",
           type: "kbd",
           desc: "Cycle permission modes ([[Alt+M]] on Windows without VT input)",
+        },
+        {
+          key: "Ctrl+X Y / O / D",
+          type: "kbd",
+          desc: "Answer a prompt for an action that auto mode or the sandbox blocked — always allow / allow for now / deny",
         },
         {
           key: "Alt+P",

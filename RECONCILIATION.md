@@ -6,6 +6,60 @@ Claude Code build the page was verified against; it should match `version` in
 
 ---
 
+## 2.1.353 — 2026-12-22
+
+Full pass, 2.1.306 → 2.1.353. Verified against `claude --help` and subcommand helps, the changelog for
+that window, and `/docs/en/{commands,interactive-mode,keybindings,cli-reference,sessions,remote-control,model-config,terminal-config,memory,advisor,ship-command,scheduled-tasks,setup}`.
+The `2.1.353` binary only confirmed that strings exist — see the first open question.
+
+**Removed**
+
+- Session picker `1`–`9` — a typed number now searches instead of opening a session (v2.1.326).
+
+**Fixed (was wrong)**
+
+- `claude -c` — skips only background sessions that are still running; finished ones reopen (v2.1.257).
+- Remote Control requirements — `DISABLE_TELEMETRY` alone no longer blocks it (v2.1.283, except with Trusted Devices);
+  `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC` and `CLAUDE_CODE_DISABLE_FEATURE_FLAGS` do. Ultra plan added.
+- `Shift+Enter` — Apple Terminal dropped, Windows Terminal needs 1.25+, foot added, unsupported terminals named.
+- `Ctrl+Enter` — backgrounds running work where it can, and interrupts only otherwise (v2.1.281).
+- Auto-connect toggle values are `on` / `off` / `default`. Card 2 tip rewritten for the current resume dialogs.
+
+**Changed**
+
+- Models: `fable` → Fable 5.2 (v2.1.321). `00-meta.js` and the card 4 tip.
+- `/advisor` — deprecated, turns off from 2027-01-05. Drop the row next pass if it is gone.
+- `/remote-control <text>` now sends a message instead of naming the session; `off` disconnects (v2.1.347).
+- `/tui classic` (v2.1.327), `/export` refuses an existing file (v2.1.327), `/loop` ends after 30 days (v2.1.330),
+  `/tasks` lists scheduled work (v2.1.329), `/code-review --include-nits`, `/plan open`, `/mcp` subcommand arguments,
+  `/config key=value` and its `/settings` alias, `claude rm` wording, tool flags among those not restored on resume.
+
+**Added**
+
+- Card 3: `/ship`, `/steward` (v2.1.333). Card 5: `Ctrl+X Y / O / D` for blocked actions (v2.1.345–353).
+- Card 10: `AGENTS.md` (v2.1.277, missed before). Card 11: `--settings` (v2.1.321), `claude rc`, `/plan` & `/subtask`
+  from a device (v2.1.345), `/focus`.
+
+**Left alone**
+
+- `/rename` alias `/name` — still undocumented; confirmed by running it on 2.1.353.
+- `→` / `←` in the picker — not in the docs' key table, but the changelog still mentions collapsing groups (v2.1.334).
+- New but niche or gated, not added: `/changelog`, `/restart`, `/access`, `/notifications`, `/tags`, `/project`,
+  `/eval-builder`, `/claude-approvals`, `/motion`, `/whiteboard`, `/buddy`, `claude accept-program`,
+  `claude mcp add --web`, `--allow-account-switch`, `/code-review --stack`.
+
+**Closed**
+
+- `Ctrl+L` — `/docs/en/keybindings` now defines `chat:clearInput` itself as a redraw that keeps input. No conflict.
+
+**Open questions for the next pass**
+
+- The binary is now Bun bytecode: the `type:"local",name:…` and `"ctrl+j":"chat:newline"` greps in the skill's Step 2
+  match nothing. Use the changelog and `/docs/en/keybindings` instead, and update the skill.
+- `/remote-control <text>`: `/docs/en/remote-control` still says it sets the title. Card follows the v2.1.347 changelog.
+
+---
+
 ## 2.1.306 — 2026-10-21
 
 Full pass, 2.1.281 → 2.1.306. Verified against the local `2.1.306` binary, `claude --help` and
